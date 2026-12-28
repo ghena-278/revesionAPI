@@ -1,0 +1,6 @@
+@revesionAPI_HostAddress = http://localhost:5177
+
+GET {{revesionAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
