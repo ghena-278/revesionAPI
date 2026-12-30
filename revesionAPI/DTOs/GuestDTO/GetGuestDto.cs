@@ -14,9 +14,7 @@ namespace revesionAPI.DTOs.GuestDTO
         [Required]
         [EmailAddress]
         public string Email { get; set; }
-        [ForeignKey(nameof(RoomId))]
         public Room Room { get; set; }
-        public int? RoomId { get; set; }
-        public string RoomNumber { get; set; }
+        //llll
     }
 }

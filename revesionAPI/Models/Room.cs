@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
 using Microsoft.EntityFrameworkCore;
 
 namespace revesionAPI.Models
@@ -13,6 +14,7 @@ namespace revesionAPI.Models
         [Required]
         [MaxLength(50)]
         public string Type { get; set; }
+        [JsonIgnore]
         public Guest Guest { get; set; }
 
     }

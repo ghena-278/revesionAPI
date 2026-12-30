@@ -25,7 +25,7 @@ namespace revesionAPI.Context
                 .HasOne(o => o.Department)
                 .WithMany(o => o.Staffs)
                 .HasForeignKey(o=>o.DepartmentId);
-
+           
 
             base.OnModelCreating(modelBuilder);
         }
